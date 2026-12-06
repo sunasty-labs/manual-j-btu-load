@@ -1,0 +1,48 @@
+{
+  "name": "manual-j-btu-load",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript library for ACCA Manual J cooling/heating BTU load estimation, HVAC tonnage, CFM airflow, EER2/COP, and NEC 440 electrical sizing.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "hvac",
+    "manual-j",
+    "btu",
+    "tonnage",
+    "cfm",
+    "eer2",
+    "nec-440",
+    "heat-pump",
+    "typescript"
+  ],
+  "author": "Ulysan <contact@btuload.com>",
+  "license": "MIT",
+  "homepage": "https://btuload.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bsulyan/manual-j-btu-load.git"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.0.7",
+    "typescript": "^5.9.3",
+    "vitest": "^3.0.7"
+  }
+}
