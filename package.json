@@ -38,7 +38,7 @@
   "homepage": "https://btuload.com/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bsulyan/manual-j-btu-load.git"
+    "url": "https://github.com/sunasty-labs/manual-j-btu-load.git"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^3.0.7",
